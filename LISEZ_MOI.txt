@@ -1,0 +1,7 @@
+Projet 7 : plateforme de streaming video (Azure + open source)
+
+rapport/  : rapport final (30 pages) et parties separees (theorie, taches 1, 2, 4)
+code/     : tout le code du projet, par tache (voir code/projet7-tache3/LIRE_EN_PREMIER.md)
+
+Pour deployer sur Azure Cloud Shell, envoyer uniquement le zip du dossier code/projet7-tache3
+(voir README.md dans ce dossier). Pour lancer l'application : tache4_app/LISEZMOI.txt
